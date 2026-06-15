@@ -34,3 +34,4 @@ gha-creds-*.json
 
 # Other
 .tanstack/
+.obsidian/

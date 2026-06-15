@@ -7,9 +7,12 @@ import type { PagePreview, PageRawData } from "@/types/Page";
  *
  * Sử dụng React Query để fetch dữ liệu từ server và quản lý trạng thái tải.
  *
- * @param pageId - ID của trang cần lấy preview. Nếu undefined, query sẽ không được kích hoạt.
- * @param options - Các tùy chọn bổ sung cho useQuery, ngoại trừ queryKey và queryFn.
- * @returns Kết quả truy vấn từ React Query, bao gồm dữ liệu, trạng thái tải, và lỗi (nếu có).
+ * @param pageId - ID của trang cần lấy preview. Nếu undefined, query sẽ không
+ * được kích hoạt.
+ * @param options - Các tùy chọn bổ sung cho useQuery, ngoại trừ queryKey và
+ * queryFn.
+ * @returns Kết quả truy vấn từ React Query, bao gồm dữ liệu, trạng thái tải,
+ * và lỗi (nếu có).
  */
 export function usePagePreviewQuery(
 	pageId: string | undefined,

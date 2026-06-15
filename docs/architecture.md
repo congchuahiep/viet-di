@@ -16,7 +16,7 @@ Nếu bạn muốn tự triển khai **Giấy** và lưu trữ dữ liệu trên
 
 # Yjs Server
 
-_Đọc phần [collaborate-with-yjs.md](docs/collaborate-with-yjs.md) trước khi tìm hiểu nội dung phần này_
+_Đọc phần [collaborate-with-yjs.md](./collaborate-with-yjs.md) trước khi tìm hiểu nội dung phần này_
 
 "Giấy" sử dụng Yjs để cho phép nhiều người dùng cùng lúc chỉnh sửa một trang tài liệu. Để đạt được điều này, thay vì lưu trữ dữ liệu theo cách truyền thống, Yjs sử dụng một loại dữ liệu đặc biệt gọi là "Shared type". Shared type cho phép các thay đổi từ nhiều người dùng được đồng bộ hóa liên tục và nhất quán.
 
@@ -52,4 +52,4 @@ Như vậy ở đây ta có luồng hoạt động của Yjs Server như sau:
 2. Khi một client thay đổi nội dung của yDoc, server sẽ phát ra sự kiện `update` và gửi dữ liệu cập nhật đến tất cả các client khác trong room.
 3. Khi một client ngắt kết nối, server sẽ xóa yDoc khỏi bộ nhớ.
 
-Như vậy, Yjs Server giúp các client kết nối với nhau và đồng bộ hóa dữ liệu trong một phòng chat.
+Như vậy, Yjs Server giúp các client kết nối với nhau và đồng bộ hóa dữ liệu trong một phòng.

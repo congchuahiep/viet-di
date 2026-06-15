@@ -1,14 +1,12 @@
 import { HocuspocusProvider } from "@hocuspocus/provider";
 import { useEffect, useState } from "react";
-import { toast } from "sonner";
 import { Skeleton } from "@/components/ui/skeleton";
-import { usePagePreviewQuery, usePageLocalQuery } from "@/services/pages";
+import { websocketEndpoint } from "@/configs";
+import { usePageLocalQuery, usePagePreviewQuery } from "@/services/pages";
 import { useAuthStore } from "@/stores/auth";
 import type { Page, YjsConnectStatus } from "@/types";
 import { YjsPageContext } from "../context";
 import { createYjsPageStore } from "../store";
-
-const YJS_PAGE_URL = import.meta.env.VITE_YJS_PAGE_SERVER;
 
 interface YjsPageProviderProps {
 	pageId: string;
@@ -36,7 +34,7 @@ export default function YjsPageProvider({
 
 		setStatus("connecting");
 		const provider = new HocuspocusProvider({
-			url: YJS_PAGE_URL,
+			url: websocketEndpoint.page,
 			name: pageId,
 			document: localPageData?.page_data, // Nếu page_data không có thì để yjs provider server tự fetch
 			token: token,
@@ -98,9 +96,9 @@ export default function YjsPageProvider({
 		};
 	}, [localPageData, token, pageId, isFetching, fetchPagePreview]);
 
-	useEffect(() => {
-		if (error) toast.error(error.message);
-	}, [error]);
+	// useEffect(() => {
+	// 	if (error) toast.error(error.message);
+	// }, [error]);
 
 	if (isFetching) {
 		return <PageLoading />;

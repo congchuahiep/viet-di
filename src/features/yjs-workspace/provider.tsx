@@ -1,12 +1,11 @@
 import { HocuspocusProvider } from "@hocuspocus/provider";
 import { useEffect, useState } from "react";
+import { websocketEndpoint } from "@/configs";
 import { useWorkspacesQuery } from "@/services/workspaces";
 import { useAuthStore } from "@/stores/auth";
 import type { Workspace, YjsConnectStatus } from "@/types";
 import { YjsWorkspaceContext } from "./context";
 import { createYjsWorkspaceStore } from "./store";
-
-const YJS_WORKSPACE_URL = import.meta.env.VITE_YJS_WORKSPACE_SERVER;
 
 /**
  * React Provider component chịu trách nhiệm khởi tạo và cung cấp Zustand store
@@ -64,7 +63,7 @@ export const YjsWorkspaceProvider = ({
 
 		setStatus("connecting");
 		const provider = new HocuspocusProvider({
-			url: YJS_WORKSPACE_URL,
+			url: websocketEndpoint.workspace,
 			name: activeWorkspace.id,
 		});
 

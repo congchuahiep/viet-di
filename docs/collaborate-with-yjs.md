@@ -11,7 +11,7 @@ npm install yjs
 #### Refs:
 
 - [Yjs Docs](https://docs.yjs.dev/): Main source about Yjs.
-- [offline-first.md](docs/offline-first.md): Ability to work offline in Giấy (Read after you've finished reading this article)
+- [offline-first.md](./offline-first.md): Ability to work offline in Giấy (Read after you've finished reading this article)
 
 # Shared type
 
