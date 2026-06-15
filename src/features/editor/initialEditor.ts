@@ -7,9 +7,9 @@ import { composePlugins, type Plugin } from "@/features/editor/composePlugins";
 /**
  * Khởi tạo editor, có chế độ cộng tác
  *
+ * @param plugins
  * @param contentData
  * @param provider
- * @param initialValue
  * @returns
  */
 export default function initialEditor(

@@ -23,11 +23,11 @@ const useAppsidebarItems = (navigate: NavigateFunction) => [
 		icon: Home,
 		onClick: () => navigate("/"),
 	},
-	{
-		title: "Search",
-		url: "#",
-		icon: Search,
-	},
+	// {
+	// 	title: "Search",
+	// 	url: "#",
+	// 	icon: Search,
+	// },
 	{
 		title: "Settings",
 		url: "#",
